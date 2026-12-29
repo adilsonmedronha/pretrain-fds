@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")"
+
+if [[ ! -s artifacts/experiments/research.json ]]; then
+  echo 'Resultados ausentes. Gere-os antes com ./run.sh reproduce.' >&2
+  exit 1
+fi
+
+exec "${PYTHON:-python3}" -m dock_research.presentation_server
