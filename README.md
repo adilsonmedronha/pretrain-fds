@@ -40,4 +40,4 @@ Reproduza os experimentos:
 - `scripts/` — utilitários de apoio.
 - `resultados.csv` — resultados tabulares consolidados.
 
-Os dados do case são sintéticos, gerados com seed fixa. O tracking W&B é configurado para modo offline. O uso de assistência de programação está declarado conforme exigido pelo challenge. Resultados e protocolo devem ser revalidados pela equipe receptora antes de uso operacional.
+Os dados são sintéticos e usam seed fixa. O tracking do W&B fica em modo offline. Assistentes de código foram usados na implementação e na revisão da documentação, conforme declarado no enunciado.
