@@ -1,25 +1,43 @@
-# Dock RS01 - Adilson Medronha
+# Dock RS01 · Fraud Detection
 
-## Dependências
+Pesquisa sobre o valor do histórico transacional para antecipar fraude e o custo de aprender representações auto-supervisionadas.
+
+## Apresentação
+
+Relatório interativo local, servido apenas em `127.0.0.1:8765`:
+
 ```bash
-./setup_environment.sh # cria .venv e instala dependências
+./run_presentation
 ```
 
-## Relatório **(Site)** local: `http://127.0.0.1:8765/`.
-```bash
-./run_presentation  # abre a apresentacao; não instala pacotes nem treina
-```
+Abra [http://127.0.0.1:8765/](http://127.0.0.1:8765/) no navegador.
+
+## Relatório científico
+
+- [Relatório em PDF](AdilsonMedronha_report.pdf)
+- [Análise adicional do CoLES/PTLS](reports/COLES_PTLS.md)
 
 ## Reprodução
+
+Crie o ambiente e instale as dependências:
+
 ```bash
-./run.sh reproduce   # reproduz os experimentos, sem reinstalar pacotes
+./setup_environment.sh
 ```
 
+Reproduza os experimentos:
 
+```bash
+./run.sh reproduce
+```
 
+## Estrutura
 
-Relatório científico em PDF (`AdilsonMedronha_report.pdf`) entregue separadamente, fora deste repositório.
+- `dock_research/` — código de dados, encoders, baselines e experimentos.
+- `site/` — apresentação interativa e visualizações.
+- `dados/` — dados sintéticos usados no case.
+- `artifacts/` — resultados e representações exportados pelos experimentos.
+- `scripts/` — utilitários de apoio.
+- `resultados.csv` — resultados tabulares consolidados.
 
-O código Python da pesquisa fica em `dock_research/`; utilitários executáveis ficam em `scripts/`.
-
-O projeto usa dados sintéticos com seed fixa e tracking W&B offline. O challenge exige declarar uso de assistência de programação; ela foi utilizada no desenvolvimento e revisão do código. Protocolo e resultados são artefatos do projeto e devem ser revalidados pela equipe receptora.
+Os dados do case são sintéticos, gerados com seed fixa. O tracking W&B é configurado para modo offline. O uso de assistência de programação está declarado conforme exigido pelo challenge. Resultados e protocolo devem ser revalidados pela equipe receptora antes de uso operacional.
